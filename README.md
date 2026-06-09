@@ -3,7 +3,7 @@
 ## 🛡️ About Me
 
 <p>안녕하세요! <b>중부대학교 정보보호학 전공</b> 김민재입니다.<br>
-세상을 안전하게 만드는 <b>정보보안 전문가</b>를 꿈꾸고 있습니다.</p>
+웹프로그래밍을 정말 사랑합니다.</p>
 
 * 🎓 **Education**: Joongbu University, Information Security (Major)
 * 🏅 **Certification**: <b>인터넷 보안전문가 2급</b> 취득 (2025.12)
